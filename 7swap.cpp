@@ -24,11 +24,12 @@ class Swap {
 };
 
 int main(){
-Swap pranav;
+Swap prasad;
 prasad.getinfo();
 prasad.swapnumber();
 prasad.showinfo();
 
 }
+
 
 
