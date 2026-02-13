@@ -25,9 +25,10 @@ class Swap {
 
 int main(){
 Swap pranav;
-pranav.getinfo();
-pranav.swapnumber();
-pranav.showinfo();
+prasad.getinfo();
+prasad.swapnumber();
+prasad.showinfo();
 
 }
+
 
